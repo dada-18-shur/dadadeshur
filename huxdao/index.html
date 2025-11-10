@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>武清湖心岛生态艺境 - 自然·人文·温馨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2c6e49',
+                        secondary: '#a4c3b2',
+                        accent: '#cce3de',
+                        dark: '#2c3e50',
+                        light: '#f6fff8'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light text-dark font-sans">
+    <!-- 导航栏 -->
+    <header class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fa fa-tree text-primary text-2xl"></i>
+                <h1 class="text-xl md:text-2xl font-bold text-primary">湖心岛生态艺境</h1>
+            </div>
+            <nav class="hidden md:flex gap-8">
+                <a href="#home" class="text-dark hover:text-primary transition-colors">首页</a>
+                <a href="#about" class="text-dark hover:text-primary transition-colors">关于我们</a>
+                <a href="#features" class="text-dark hover:text-primary transition-colors">项目特色</a>
+                <a href="#gallery" class="text-dark hover:text-primary transition-colors">风景展示</a>
+                <a href="#contact" class="text-dark hover:text-primary transition-colors">联系我们</a>
+            </nav>
+            <button class="md:hidden text-dark text-xl" id="menuBtn">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        <!-- 移动端菜单 -->
+        <div class="md:hidden hidden bg-white absolute w-full left-0 top-full shadow-md" id="mobileMenu">
+            <div class="container mx-auto px-4 py-3 flex flex-col gap-4">
+                <a href="#home" class="text-dark hover:text-primary transition-colors py-2">首页</a>
+                <a href="#about" class="text-dark hover:text-primary transition-colors py-2">关于我们</a>
+                <a href="#features" class="text-dark hover:text-primary transition-colors py-2">项目特色</a>
+                <a href="#gallery" class="text-dark hover:text-primary transition-colors py-2">风景展示</a>
+                <a href="#contact" class="text-dark hover:text-primary transition-colors py-2">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="pt-16 min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="video-container relative h-full w-full">
+                <video autoplay muted loop playsinline class="absolute w-full h-full object-cover">
+                  <source src="my-video.mp4" type="video/mp4">
+                  您的浏览器不支持视频播放
+                </video>
+                <div class="absolute inset-0 bg-gradient-to-b from-dark/40 to-dark/60"></div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 z-10 text-center text-white">
+            <h1 class="text-[clamp(2.5rem,8vw,5rem)] font-bold mb-6 leading-tight text-shadow animate-fade-in">
+                武清湖心岛<br>生态艺境
+            </h1>
+            <p class="text-[clamp(1rem,3vw,1.5rem)] mb-10 max-w-3xl mx-auto text-shadow">
+                自然 · 人文 · 温馨
+            </p>
+            <a href="#about" class="inline-block bg-primary hover:bg-primary/90 text-white font-medium py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                探索项目
+            </a>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-white text-3xl">
+                <i class="fa fa-angle-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-dark mb-4">关于我们</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h3 class="text-2xl font-bold text-primary mb-6">武清商务区核心位置的生态绿洲</h3>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        湖心岛生态艺境占地面积1.5万平方米，位于武清商务区的核心位置。这里集生态保护、休闲娱乐、商务接待于一体，
+                        为忙碌的都市生活提供了一处静谧的自然空间。
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                        我们致力于打造一个与自然和谐共生的环境，让每一位访客都能在这里感受到大自然的魅力，
+                        体验宁静与美好。
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-accent/50 p-4 rounded-lg flex items-center gap-3">
+                            <i class="fa fa-map-marker text-primary text-xl"></i>
+                            <span>武清商务区核心</span>
+                        </div>
+                        <div class="bg-accent/50 p-4 rounded-lg flex items-center gap-3">
+                            <i class="fa fa-area-chart text-primary text-xl"></i>
+                            <span>1.5万平方米占地</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1464822759843-44bcb45994c8?w=800&auto=format&fit=crop" alt="湖心岛全景" class="rounded-lg shadow-xl w-full h-auto object-cover">
+                        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg hidden md:block">
+                            <div class="flex items-center gap-3">
+                                <i class="fa fa-calendar-check-o text-primary text-2xl"></i>
+                                <div>
+                                    <p class="text-sm text-gray-500">开放时间</p>
+                                    <p class="font-bold">每日 9:00 - 18:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目特色 -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-dark mb-4">项目特色</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-8"></div>
+                <p class="max-w-3xl mx-auto text-gray-700 text-lg">
+                    湖心岛生态艺境拥有多种特色功能区域，满足不同访客的需求，
+                    让您在这里度过难忘的时光。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 特色1 -->
+                <div class="bg-white rounded-lg shadow-md p-8 card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-home text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">生态木屋</h3>
+                    <p class="text-gray-600">
+                        与自然和谐共生的木结构建筑，采用环保材料建造，内部设施齐全，为您提供舒适的休息空间。
+                    </p>
+                </div>
+
+                <!-- 特色2 -->
+                <div class="bg-white rounded-lg shadow-md p-8 card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-tint text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">亲水平台</h3>
+                    <p class="text-gray-600">
+                        近距离感受湖光山色的观景平台，是摄影爱好者的理想去处，也是放松心情的绝佳场所。
+                    </p>
+                </div>
+
+                <!-- 特色3 -->
+                <div class="bg-white rounded-lg shadow-md p-8 card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-leaf text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">景观草坪</h3>
+                    <p class="text-gray-600">
+                        可容纳500人活动的开阔草坪空间，适合举办各类户外活动、草坪婚礼和团队建设。
+                    </p>
+                </div>
+
+                <!-- 特色4 -->
+                <div class="bg-white rounded-lg shadow-md p-8 card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-road text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">环湖步道</h3>
+                    <p class="text-gray-600">
+                        蜿蜒优美的环岛休闲步道，全程2公里，沿途设置休息区和观景台，是散步和慢跑的好去处。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 视频展示 -->
+    <section class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">湖心岛风光</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-8"></div>
+                <p class="max-w-3xl mx-auto text-gray-300 text-lg">
+                    通过视频感受湖心岛的四季变换和美丽风光
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="video-container rounded-lg overflow-hidden shadow-2xl">
+                    <iframe 
+                        width="560" 
+                        height="315" 
+                        src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                        title="湖心岛风光展示" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        class="w-full h-full"
+                    ></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 风景展示 -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-dark mb-4">风景展示</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-8"></div>
+                <p class="max-w-3xl mx-auto text-gray-700 text-lg">
+                    湖心岛的四季风光，美不胜收
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&auto=format&fit=crop" alt="湖心岛春景" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">春日生机</h3>
+                        <p class="text-gray-600">万物复苏，绿意盎然</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=800&auto=format&fit=crop" alt="湖心岛夏景" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">夏日清凉</h3>
+                        <p class="text-gray-600">湖水涟漪，树影婆娑</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&auto=format&fit=crop" alt="湖心岛秋景" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">秋日童话</h3>
+                        <p class="text-gray-600">层林尽染，金风送爽</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1464822759843-44bcb45994c8?w=800&auto=format&fit=crop" alt="湖心岛冬景" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">冬日静谧</h3>
+                        <p class="text-gray-600">银装素裹，静谧祥和</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=800&auto=format&fit=crop" alt="湖心岛木屋" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">生态木屋</h3>
+                        <p class="text-gray-600">与自然融为一体的住所</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&auto=format&fit=crop" alt="湖心岛夜景" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">夜色阑珊</h3>
+                        <p class="text-gray-600">灯火辉煌，倒影成双</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-dark mb-6">联系我们</h2>
+                        <p class="text-gray-700 text-lg mb-8">
+                            无论您是想了解更多关于湖心岛的信息，还是有合作意向，
+                            都欢迎与我们联系，我们将竭诚为您服务。
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa fa-map-marker text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg mb-1">地址</h3>
+                                    <p class="text-gray-600">天津市武清区商务区湖心岛生态艺境</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa fa-phone text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg mb-1">电话</h3>
+                                    <p class="text-gray-600">022-12345678</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa fa-envelope text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg mb-1">邮箱</h3>
+                                    <p class="text-gray-600">info@huxindao.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa fa-clock-o text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg mb-1">开放时间</h3>
+                                    <p class="text-gray-600">每日 9:00 - 18:00</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 mt-8">
+                            <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fa fa-weixin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fa fa-weibo"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fa fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fa fa-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-xl">
+                        <h3 class="text-2xl font-bold mb-6">留言咨询</h3>
+                        <form id="contactForm">
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">姓名</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">邮箱</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="phone" class="block text-gray-700 mb-2">电话</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 mb-2">留言内容</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition-colors shadow-md hover:shadow-lg">
+                                提交留言
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="fa fa-tree text-primary text-2xl"></i>
+                        <h3 class="text-xl font-bold">湖心岛生态艺境</h3>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        自然 · 人文 · 温馨
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-weixin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-weibo text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">快速链接</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-primary transition-colors">首页</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-primary transition-colors">关于我们</a></li>
+                        <li><a href="#features" class="text-gray-400 hover:text-primary transition-colors">项目特色</a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-primary transition-colors">风景展示</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-primary transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">服务支持</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">访客指南</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">活动预订</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">商务合作</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">常见问题</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">隐私政策</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">联系方式</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa fa-map-marker text-primary mt-1"></i>
+                            <span class="text-gray-400">天津市武清区商务区湖心岛生态艺境</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa fa-phone text-primary"></i>
+                            <span class="text-gray-400">022-12345678</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa fa-envelope text-primary"></i>
+                            <span class="text-gray-400">info@huxindao.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa fa-clock-o text-primary"></i>
+                            <span class="text-gray-400">每日 9:00 - 18:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>© 2024 湖心岛生态艺境. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform transition-all duration-300 scale-0 hover:bg-primary/90">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
